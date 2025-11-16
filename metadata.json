@@ -1,0 +1,5 @@
+{
+  "name": "Traductor LSE con IA",
+  "description": "Una aplicación web que utiliza la IA de Gemini para traducir frases en español a la estructura gramatical de la Lengua de Signos Española (LSE) y muestra las imágenes correspondientes a cada palabra.",
+  "requestFramePermissions": []
+}
